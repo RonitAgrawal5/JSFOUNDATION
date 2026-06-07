@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Color switchert</title>
+</head>
+
+<style>
+    body{
+        margin: 0;
+    }
+    div{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    #box-container{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        flex-direction: row;
+    }
+    .button{
+        margin: 0;
+        padding: 0;
+        border-color: black;
+        border: solid 2px;
+        width: 80px;
+        height: 80px;
+        display: inline-block;
+    }
+    #grey{ background-color: grey}
+    #yellow{background-color: yellow}
+    #blue{background-color: blue}
+    #white{background-color: white}
+</style>
+<body>
+    <div>
+        <h1>Color Switcher</h1>  
+        <div id="box-container">
+            <span class="button" id="grey"></span>
+            <span class="button" id="yellow"></span>
+            <span class="button" id="blue"></span>
+            <span class="button" id="white"></span>
+        </div>
+        
+        <h2>try clicking on one of the colors above</h2>
+        <span>to change the backgorund color of the page</span>
+    </div>     
+    <script src="project1.js"></script>
+</body>
+</html>
