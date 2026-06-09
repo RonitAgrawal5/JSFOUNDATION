@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess the number</title>
+  </head>
+  <style>
+    body {
+      background-color: #19a2ab;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+    }
+    .container {
+      text-align: center;
+    }
+    .guesses {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      gap: 10px;
+    }
+    input {
+      width: 200px;
+    }
+    #submit {
+      margin: 10px;
+      padding: 15px;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <h1>NUMBER GUESSING GAME</h1>
+      <p>Try and guess the number between 1 to 100</p>
+      <p>You have 10 attempts to guess the right number</p>
+      <form>
+        <h1>Guess the number:</h1>
+        <input type="text" id="guessfield" />
+        <div id="submit">
+          <button>submit</button>
+        </div>
+      </form>
+      <div class="guesses">
+        <div>
+          <p>Previous guesses: <span class="prev"></span></p>
+          <p>Remaining guesses: <span class="Lastresult">10</span></p>
+          <p class="loworhigh"></p>
+        </div>
+      </div>    
+    </div>
+    <script src="project4.js"></script>
+  </body>
+</html>
