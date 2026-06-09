@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI CALCULATOR</title>
+</head>
+<style>
+    body{
+        margin: 0;padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        background-color: beige;
+        color: rgb(70, 68, 68);
+    }
+    .container{
+        margin: 20vh;
+        padding: 10px;
+        border: 2px solid rgb(48, 45, 45);
+        border-radius: 2%;
+    }
+    h1{
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    button{
+        display: block;
+        margin: 0 auto;
+    }
+    #but{
+        padding: 10px;
+        border-bottom: 2px solid rgb(78, 68,68);
+    }
+    label{
+        margin: 2rem auto;
+        padding: auto;
+    }
+    input{
+        background-color: white;
+        margin: 2px;padding: 2px;
+        border-radius: 4px;
+    }
+    #results{
+        display: flex;
+        justify-content: center;
+        margin-bottom: 1rem;
+        font-weight: bold
+    }
+</style>
+<body>
+    <div class="container">
+        <h1>BMI CALCULATOR</h1>
+        <form>
+            <p>
+                <label>Height in cm:</label>
+                <input type="number" id="height">
+            </p>
+            <p>
+                <label>Weight in kg:</label>
+                <input type="number" id="weight">
+            </p>
+            <div id="but">
+
+                <button>Calculate bmi</button>
+            </div>
+            <div id="results">result will be displayed here</div>
+            <div id="weight_guide">
+                <h3>BMI WIEGHT GUIDE</h3>
+                <P>Under weight = less than 18.6 </P>
+                <P>Normal Range = 18.6 and 24.9</P>
+                <P>Over weight = greater than 24.9</P>
+            </div>
+        </form>
+    </div>
+    <script src="project2.js"></script>
+</body>
+</html>
